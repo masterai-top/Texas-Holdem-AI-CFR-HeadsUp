@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 单挑无限注德州扑克 CFR AI 项目|德州扑克AI | 德州最强AI源码| 可战胜职业牌手 | AI训练模型
+# 单挑无限注德州扑克 CFR AI 项目|德州扑克AI | 德州AI源码| 可战胜职业牌手 | AI训练模型
 
 > **CFR算法 + 深度神经网络 + 蓝图搜索 | C++实现 | 全套AI源代码**
 
